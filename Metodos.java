@@ -17,7 +17,7 @@ public class Metodos {
             System.out.println("2. atender pedido");
             System.out.println("3. Mostrar pedidos pendientes");
             System.out.println("4. Mostrar pedidos atendidos");
-            System.out.println("5. salir");
+            System.out.println("5. salir del programa: ");
 
             opt = met.Validarentero(sc);
             sc.nextLine();
